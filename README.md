@@ -86,7 +86,11 @@ Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di P
 
 ## Cara dibuat
 
-Bangunannya dirakit skrip Luau di Roblox Studio, 221 skrip dan 38.619 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel](artikel/artikel.md). Repo ini berisi gambar dan catatan. Kode sumber map tidak disertakan.
+Bangunannya dirakit skrip Luau di Roblox Studio, 221 skrip dan 38.619 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode sumber map tidak disertakan.
+
+## Dokumentasi lengkap
+
+[Dokumentasi-Teluk-Senja.docx](dokumentasi/Dokumentasi-Teluk-Senja.docx), 56 halaman: semua tempat, kontrol, kendaraan, permainan, dan cara menerbitkan map, lengkap dengan screenshot.
 
 ## Baca artikelnya
 
