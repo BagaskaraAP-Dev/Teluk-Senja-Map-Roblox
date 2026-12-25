@@ -94,6 +94,10 @@ Bangunannya dirakit skrip Luau di Roblox Studio, 221 skrip dan 38.619 part, tanp
 
 ## Baca artikelnya
 
+- [Blogspot](https://bagaskaraamuktipalapa.blogspot.com/2026/12/teluk-senja-map-roblox-55-tempat-karya.html)
+- [WordPress](https://bagaskaraamuktipalapa.wordpress.com/2026/12/25/teluk-senja-map-roblox-55-tempat-karya-bagaskara-amukti-palapa/)
+- [Medium](https://medium.com/@karabagas580/teluk-senja-map-roblox-55-tempat-karya-bagaskara-amukti-palapa-c707b1042ad3)
+- [Substack](https://bagaskaraamuktipalapa.substack.com/p/teluk-senja-map-roblox-55-tempat)
 - [Telegraph](https://telegra.ph/Teluk-Senja-map-Roblox-dengan-55-tempat-di-tepi-pantai-12-25)
 - [Rentry](https://rentry.co/bagaskara-teluk-senja)
 
