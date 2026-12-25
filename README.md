@@ -9,14 +9,18 @@ Teluk Senja adalah map Roblox tentang kawasan pantai saat sore, buatan [Bagaskar
 - [Teluk Senja](https://www.roblox.com/games/79043299139604/Teluk-Senja)
 - [Teluk Senja | Hangout WIB](https://www.roblox.com/games/71039841232194/Teluk-Senja-Hangout-WIB)
 
-Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di PC, ponsel, dan tablet, untuk umur 16 tahun ke atas. Terbit 25 Desember 2026.
+Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di PC, ponsel, dan tablet, untuk umur 16 tahun ke atas. Terbit 25 Desember 2026, versi sekarang 10.3.
+
+## Pembaruan 26 Desember 2026
+
+Versi 10.3 menanggapi keluhan pemain. Avatar tinggi tidak lagi setinggi atap stan, jumlah segitiga di map turun dari sekitar 11,2 juta ke 3,89 juta supaya lebih ringan di ponsel, dan stan di Pasar Malam, Taman Ria, serta Angkringan Pantai diberi jarak. Rinciannya di [PEMBARUAN.md](PEMBARUAN.md).
 
 ## Isi map
 
 - Laut: jet ski dua orang, banana boat empat orang, speedboat
 - Wahana: roller coaster, menara jatuh, bumper cars, sirkuit kart, flying fox, bianglala, kereta gantung
 - Permainan: arcade, stan karnaval, susun bentuk, dan 16 jenis ikan untuk dipancing
-- Tempat duduk: 1.398 kursi
+- Tempat duduk: 1.396 kursi
 - Waktu: jam di map mengikuti WIB, kembang api setiap jam bulat dari pukul 18.00 sampai 03.00
 
 | | |
@@ -86,11 +90,11 @@ Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di P
 
 ## Cara dibuat
 
-Bangunannya dirakit skrip Luau di Roblox Studio, 221 skrip dan 38.619 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode sumber map tidak disertakan.
+Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.465 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode sumber map tidak disertakan.
 
 ## Dokumentasi lengkap
 
-[Dokumentasi-Teluk-Senja.docx](dokumentasi/Dokumentasi-Teluk-Senja.docx), 56 halaman: semua tempat, kontrol, kendaraan, permainan, dan cara menerbitkan map, lengkap dengan screenshot.
+[Dokumentasi-Teluk-Senja.docx](dokumentasi/Dokumentasi-Teluk-Senja.docx), 59 halaman: semua tempat, kontrol, kendaraan, permainan, hasil uji, dan cara menerbitkan map, lengkap dengan screenshot.
 
 ## Baca artikelnya
 
@@ -103,7 +107,7 @@ Bangunannya dirakit skrip Luau di Roblox Studio, 221 skrip dan 38.619 part, tanp
 
 ## Yang sudah dan belum diuji
 
-Map sudah diuji di Roblox Studio, termasuk simulasi layar ponsel. Uji di server publik dengan banyak pemain dan di ponsel asli masih berjalan.
+Map sudah diuji di Roblox Studio, termasuk simulasi layar ponsel. Uji di server publik dengan banyak pemain dan di ponsel asli masih berjalan. Versi 10.3 belum dicoba di ponsel dengan RAM 3 sampai 4 GB.
 
 ## In English
 
