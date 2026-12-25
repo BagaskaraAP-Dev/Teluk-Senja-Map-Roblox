@@ -88,6 +88,11 @@ Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di P
 
 Bangunannya dirakit skrip Luau di Roblox Studio, 221 skrip dan 38.619 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel](artikel/artikel.md). Repo ini berisi gambar dan catatan. Kode sumber map tidak disertakan.
 
+## Baca artikelnya
+
+- [Telegraph](https://telegra.ph/Teluk-Senja-map-Roblox-dengan-55-tempat-di-tepi-pantai-12-25)
+- [Rentry](https://rentry.co/bagaskara-teluk-senja)
+
 ## Yang sudah dan belum diuji
 
 Map sudah diuji di Roblox Studio, termasuk simulasi layar ponsel. Uji di server publik dengan banyak pemain dan di ponsel asli masih berjalan.
