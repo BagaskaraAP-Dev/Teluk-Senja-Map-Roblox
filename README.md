@@ -95,7 +95,7 @@ Versi 10.4 menghilangkan efek kabur saat masuk, menambah Mode ringan, memindahka
 
 ## Cara dibuat
 
-Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.443 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel pertama](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode sumber map tidak disertakan.
+Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.443 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel pertama](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode Luau lengkapnya, dari versi 10.1 sampai 10.4, ada di [Pelabuhan-Teduh-Roblox-Luau](https://github.com/BagaskaraAP-Dev/Pelabuhan-Teduh-Roblox-Luau).
 
 ## Dokumentasi lengkap
 
