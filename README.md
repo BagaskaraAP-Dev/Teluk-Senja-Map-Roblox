@@ -103,7 +103,16 @@ Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.443 part, tanp
 
 ## Baca artikelnya
 
-- [Panduan Pelabuhan Teduh](artikel/pelabuhan-teduh.md): cara main, tombol, daftar tempat, dan cara menaikkan FPS
+Panduan Pelabuhan Teduh, berisi cara main, tombol, daftar tempat, dan cara menaikkan FPS:
+
+- [Halaman proyek di mooncrust.my.id](https://mooncrust.my.id/pelabuhan-teduh)
+- [Blogspot](https://bagaskaraamuktipalapa.blogspot.com/2026/12/pelabuhan-teduh-hangout-wib-map-roblox.html)
+- [WordPress](https://bagaskaraamuktipalapa.wordpress.com/2026/12/26/pelabuhan-teduh-hangout-wib-map-roblox/)
+- [Medium](https://medium.com/@karabagas580/pelabuhan-teduh-hangout-wib-map-roblox-dengan-55-tempat-5f8d68c2721f)
+- [Substack](https://bagaskaraamuktipalapa.substack.com/p/pelabuhan-teduh-hangout-wib-map-roblox)
+- [Telegraph](https://telegra.ph/Pelabuhan-Teduh--Hangout-WIB-Map-Roblox-dengan-55-Tempat-12-26)
+- [Rentry](https://rentry.co/bagaskara-pelabuhan-teduh)
+- [Salinan di repo ini](artikel/pelabuhan-teduh.md)
 
 Artikel pertama terbit dengan nama Teluk Senja:
 
