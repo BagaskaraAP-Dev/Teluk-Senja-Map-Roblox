@@ -2,6 +2,8 @@
 
 Oleh [Bagaskara Amukti Palapa](https://mooncrust.my.id/bagaskara) ([mooncrust.my.id](https://mooncrust.my.id)), 25 Desember 2026
 
+Catatan 26 Desember 2026: map ini sekarang bernama Pelabuhan Teduh. Panduan terbarunya ada di [pelabuhan-teduh.md](pelabuhan-teduh.md).
+
 Pukul 17.30 WIB. Kamu duduk di kursi pantai, Kapal Besar bersandar di depan, dan setengah jam lagi kembang api pertama naik dari laut. Itu sore yang biasa di Teluk Senja, map Roblox yang saya buat dan terbitkan pada 25 Desember 2026.
 
 Map ini punya 55 tempat, 81 kendaraan, dan 1.398 kursi, semuanya gratis. Tulisan ini mengajak kamu keliling dari sore sampai malam, lalu bercerita bagaimana map sebesar itu dibangun dari kode. Di bagian pukul 21.00 ada cara menyalakan kembang api tanpa menunggu jadwal.

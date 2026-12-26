@@ -1,19 +1,23 @@
-# Teluk Senja, map Roblox
+# Pelabuhan Teduh | Hangout WIB, map Roblox
 
-Teluk Senja adalah map Roblox tentang kawasan pantai saat sore, buatan [Bagaskara Amukti Palapa](https://mooncrust.my.id/bagaskara) ([mooncrust.my.id](https://mooncrust.my.id)). Isinya 55 tempat: pantai, taman wahana, sirkuit kart, bioskop, pasar malam, dan kafe di puncak gunung.
+![Gambar utama Pelabuhan Teduh | Hangout WIB](gambar/sampul-pelabuhan-teduh-hangout-wib.jpg)
 
-![Pantai Senja dengan Kapal Besar](gambar/1-pantai-senja.jpg)
+Pelabuhan Teduh adalah map Roblox tentang kawasan pelabuhan dan pantai saat sore, buatan [Bagaskara Amukti Palapa](https://mooncrust.my.id/bagaskara) ([mooncrust.my.id](https://mooncrust.my.id)). Isinya 55 tempat: pantai, taman wahana, sirkuit kart, bioskop, pasar malam, dan kafe di puncak gunung.
 
 ## Main di Roblox
 
-- [Teluk Senja](https://www.roblox.com/games/79043299139604/Teluk-Senja)
-- [Teluk Senja | Hangout WIB](https://www.roblox.com/games/71039841232194/Teluk-Senja-Hangout-WIB)
+- [Pelabuhan Teduh](https://www.roblox.com/games/93502669291156/Pelabuhan-Teduh)
+- [Pelabuhan Teduh | Hangout WIB](https://www.roblox.com/games/78472292713552/Pelabuhan-Teduh-Hangout-WIB)
 
-Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di PC, ponsel, dan tablet, untuk umur 16 tahun ke atas. Terbit 25 Desember 2026, versi sekarang 10.3.
+Isi keduanya sama karena diterbitkan dari satu file. Gratis, bisa dimainkan di PC, ponsel, dan tablet, untuk umur 16 tahun ke atas. Terbit 26 Desember 2026 dengan versi 10.4.
+
+## Dari Teluk Senja ke Pelabuhan Teduh
+
+Map ini pertama terbit pada 25 Desember 2026 dengan nama Teluk Senja. Sehari kemudian namanya menjadi Pelabuhan Teduh, dan versi barunya terbit di dua halaman baru. Halaman lama masih dibuka dengan versi 10.3: [Teluk Senja](https://www.roblox.com/games/79043299139604/Teluk-Senja) dan [Teluk Senja | Hangout WIB](https://www.roblox.com/games/71039841232194/Teluk-Senja-Hangout-WIB). Alamat repo ini tetap memakai nama lama supaya tautan yang sudah beredar tidak putus.
 
 ## Pembaruan 26 Desember 2026
 
-Versi 10.3 menanggapi keluhan pemain. Avatar tinggi tidak lagi setinggi atap stan, jumlah segitiga di map turun dari sekitar 11,2 juta ke 3,89 juta supaya lebih ringan di ponsel, dan stan di Pasar Malam, Taman Ria, serta Angkringan Pantai diberi jarak. Rinciannya di [PEMBARUAN.md](PEMBARUAN.md).
+Versi 10.4 menghilangkan efek kabur saat masuk, menambah Mode ringan, memindahkan trampolin yang membuat pemain terpental, menata ulang lampu Komidi Putar dan Ruang Hati, dan menambah lima lagu pop berbahasa Inggris. Rinciannya di [PEMBARUAN.md](PEMBARUAN.md).
 
 ## Isi map
 
@@ -21,6 +25,7 @@ Versi 10.3 menanggapi keluhan pemain. Avatar tinggi tidak lagi setinggi atap sta
 - Wahana: roller coaster, menara jatuh, bumper cars, sirkuit kart, flying fox, bianglala, kereta gantung
 - Permainan: arcade, stan karnaval, susun bentuk, dan 16 jenis ikan untuk dipancing
 - Tempat duduk: 1.396 kursi
+- Musik: 11 lagu yang berganti menurut kawasan, bisa dipilih lewat turntable dan papan request
 - Waktu: jam di map mengikuti WIB, kembang api setiap jam bulat dari pukul 18.00 sampai 03.00
 
 | | |
@@ -90,13 +95,17 @@ Versi 10.3 menanggapi keluhan pemain. Avatar tinggi tidak lagi setinggi atap sta
 
 ## Cara dibuat
 
-Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.465 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode sumber map tidak disertakan.
+Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.443 part, tanpa model dari Toolbox. Penjelasannya ada di [artikel pertama](artikel/artikel.md). Repo ini berisi gambar dan dokumentasi. Kode sumber map tidak disertakan.
 
 ## Dokumentasi lengkap
 
-[Dokumentasi-Teluk-Senja.docx](dokumentasi/Dokumentasi-Teluk-Senja.docx), 59 halaman: semua tempat, kontrol, kendaraan, permainan, hasil uji, dan cara menerbitkan map, lengkap dengan screenshot.
+[Dokumentasi-Pelabuhan-Teduh-Hangout-WIB.docx](dokumentasi/Dokumentasi-Pelabuhan-Teduh-Hangout-WIB.docx), 64 halaman: semua tempat, kontrol, kendaraan, permainan, hasil uji, dan cara menerbitkan map, lengkap dengan screenshot. Dokumentasi versi 10.3 masih ada di [Dokumentasi-Teluk-Senja.docx](dokumentasi/Dokumentasi-Teluk-Senja.docx).
 
 ## Baca artikelnya
+
+- [Panduan Pelabuhan Teduh](artikel/pelabuhan-teduh.md): cara main, tombol, daftar tempat, dan cara menaikkan FPS
+
+Artikel pertama terbit dengan nama Teluk Senja:
 
 - [Blogspot](https://bagaskaraamuktipalapa.blogspot.com/2026/12/teluk-senja-map-roblox-55-tempat-karya.html)
 - [WordPress](https://bagaskaraamuktipalapa.wordpress.com/2026/12/25/teluk-senja-map-roblox-55-tempat-karya-bagaskara-amukti-palapa/)
@@ -107,11 +116,15 @@ Bangunannya dirakit skrip Luau di Roblox Studio, 223 skrip dan 38.465 part, tanp
 
 ## Yang sudah dan belum diuji
 
-Map sudah diuji di Roblox Studio, termasuk simulasi layar ponsel. Uji di server publik dengan banyak pemain dan di ponsel asli masih berjalan. Versi 10.3 belum dicoba di ponsel dengan RAM 3 sampai 4 GB.
+Map sudah diuji di Roblox Studio, termasuk simulasi layar ponsel. Uji di server publik dengan banyak pemain dan di ponsel asli masih berjalan. Versi 10.4 belum dicoba di ponsel dengan RAM 3 sampai 4 GB.
 
 ## In English
 
-Teluk Senja ("Dusk Bay") is a free Roblox hangout map by Bagaskara Amukti Palapa, an informatics student in Indonesia. It has 55 places around a seaside at sunset: water rides, a roller coaster, a kart track, a cinema, a night market, and a cafe on a mountain top. The buildings are assembled by Luau scripts in Roblox Studio. Ages 16 and up.
+Pelabuhan Teduh ("Calm Harbor", first released as Teluk Senja) is a free Roblox hangout map by Bagaskara Amukti Palapa, an informatics student in Indonesia. It has 55 places around a seaside at sunset: water rides, a roller coaster, a kart track, a cinema, a night market, and a cafe on a mountain top. The buildings are assembled by Luau scripts in Roblox Studio. Ages 16 and up.
+
+## Tentang pembuatnya
+
+Bagaskara Amukti Palapa, mahasiswa semester 1 Teknik Informatika di Universitas Bina Darma, Palembang. Proyek lain ada di [mooncrust.my.id](https://mooncrust.my.id) dan [halaman profil](https://mooncrust.my.id/bagaskara). Laporan bug bisa ditulis di [Issues](https://github.com/BagaskaraAP-Dev/Teluk-Senja-Map-Roblox/issues) atau dikirim ke Instagram @bgskara_ap.
 
 ## Hak cipta
 

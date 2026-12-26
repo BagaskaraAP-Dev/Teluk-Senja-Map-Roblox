@@ -1,4 +1,49 @@
-# Pembaruan Teluk Senja
+# Pembaruan Pelabuhan Teduh
+
+## Versi 10.4, 26 Desember 2026
+
+Versi pertama dengan nama Pelabuhan Teduh. Sebelumnya map ini bernama Teluk Senja. Judul papan peta dan panel peta ikut berganti, dan gelar Bintang Teluk di Kios Souvenir menjadi Bintang Pelabuhan. Selebihnya, versi ini menjawab enam masukan pemain.
+
+![Papan peta di plaza](gambar/18-papan-peta.jpg)
+
+### Layar kabur
+
+Efek kabur di kejauhan mati sejak pemain masuk. Efeknya hanya menyala di Mode Foto, atau kalau pemain menyalakannya di menu Grafis.
+
+### FPS
+
+Map ini punya 1.124 lampu, dan cahaya adalah beban terberatnya. Gaya cahaya diganti dari Realistic ke Soft, lampu yang jauh dimatikan sampai pemain mendekat, dan benda yang membuat bayangan berkurang dari 9.764 menjadi 7.860. Menu Grafis mendapat sakelar Mode ringan. Kalau FPS di bawah 40, Mode ringan menyala sendiri.
+
+FPS malam hari di laptop RTX 2050, dengan setelan 10.3 dan 10.4 dipasang bergantian di map yang sama:
+
+| Kualitas grafis | Setelan 10.3 | Setelan 10.4 |
+|---|---|---|
+| Tinggi, rata-rata empat tempat | 12,5 FPS | 19,1 FPS |
+| Rendah, rata-rata dua tempat | 19,7 FPS | 21,7 FPS |
+
+Kartu grafis laptopnya sedang tertahan di 210 dari 2.100 MHz, jadi angkanya rendah. Yang bisa dibandingkan adalah selisihnya.
+
+### Trampolin di dekat perosotan
+
+Pemain yang turun dari perosotan Taman Bermain dulu langsung terpental. Trampolinnya dipindah, jadi sekarang pemain mendarat di matras.
+
+![Perosotan dan trampolin di Taman Bermain](gambar/17-taman-bermain.jpg)
+
+### Lampu
+
+Lampu Komidi Putar diredupkan dan menyala selang-seling. Ruang Hati mendapat empat lampu hati di setiap ruang, dan Taman Hati mendapat sembilan lampu di sudut yang gelap.
+
+| Komidi Putar | Ruang Hati |
+|---|---|
+| ![Komidi Putar](gambar/15-komidi-putar.jpg) | ![Ruang Hati](gambar/16-ruang-hati.jpg) |
+
+### Lagu
+
+Lima lagu baru dari APM Music: Fear of Flying, When Love Is Gone, Once Again, You Never Needed Me, dan Consider This. Total sekarang 11 lagu.
+
+### Yang diuji
+
+Diuji di Roblox Studio: 223 skrip lolos kompilasi, Output bersih saat Play, kedua perosotan, sepuluh lagu, papan request, dan Mode Foto. Versi ini belum dicoba di ponsel dengan RAM 3 sampai 4 GB.
 
 ## Versi 10.3, 26 Desember 2026
 
